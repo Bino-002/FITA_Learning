@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="automation.Test_case.smoke_test.smoke_test">
+        <methods>
+          <include name="initialize"/>
+          <include name="tc_08_verify_home_page_elements"/>
+          <include name="tc_01_verify_loginuser_with_correct_email_and_password"/>
+        </methods>
+      </class> <!-- automation.Test_case.smoke_test.smoke_test -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
